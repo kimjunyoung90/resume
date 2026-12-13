@@ -40,7 +40,7 @@
 
 |분야|기술 스택|
 |---|---|
-|Backend|`Java`, `Spring Framework`, `MyBatis`|
+|Backend|`Java`, `Spring Framework`, `MyBatis`, `JPA`|
 |DB|`Oracle`, `PostgreSQL`, `Redis`|
 |Frontend|`JavaScript`, `React`, `Redux`, `Redux-Saga`|
 |DevOps|`Linux`, `Jenkins`, `Git`, `ELK`, `APM`|
